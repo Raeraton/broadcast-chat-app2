@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">BroadcastMessenger</string>
+
+    <string name="login_username_input_label">Username</string>
+    <string name="login_password_input_label">Password</string>
+    <string name="login_password_input_label_wrong">Need to contain numbers, small and big letters</string>
+    <string name="login_button_text">Register</string>
+</resources>
